@@ -1,0 +1,275 @@
+[
+  {
+    "matchId": "3391205",
+    "matchUrl": "https://www.tennisexplorer.com/match-detail/?id=3391205",
+    "date": "2026-11-30",
+    "time": "21:25",
+    "status": "finished",
+    "tour": "atp-single",
+    "tournament": "Bogotá challenger",
+    "tournamentUrl": "https://www.tennisexplorer.com/bogota-challenger/2026/atp-men/",
+    "round": "1. round",
+    "surface": "clay",
+    "player1": "Jarry Nicolas",
+    "player1Url": "https://www.tennisexplorer.com/player/jarry",
+    "player1Seed": null,
+    "player1Rank": 746,
+    "player2": "Ficovich Juan Pablo",
+    "player2Url": "https://www.tennisexplorer.com/player/ficovich",
+    "player2Seed": "5",
+    "player2Rank": 388,
+    "winner": "Jarry Nicolas",
+    "setsPlayer1": 2,
+    "setsPlayer2": 0,
+    "setScores": [
+      "6-4",
+      "6-4"
+    ],
+    "score": "2-0 (6-4, 6-4)",
+    "h2h": "3-2",
+    "oddsPlayer1": 1.28,
+    "oddsPlayer2": 3.46,
+    "scrapedAt": "2026-12-01T15:19:06Z",
+    "bookmakerOdds": [
+      {
+        "bookmaker": "10Bet",
+        "player1": 1.29,
+        "player2": 3.4
+      },
+      {
+        "bookmaker": "bet-at-home",
+        "player1": 1.25,
+        "player2": 3.45
+      },
+      {
+        "bookmaker": "bet365",
+        "player1": 1.28,
+        "player2": 3.5
+      },
+      {
+        "bookmaker": "Betfair",
+        "player1": 1.32,
+        "player2": 3.71
+      },
+      {
+        "bookmaker": "Betsson",
+        "player1": 1.28,
+        "player2": 3.35
+      },
+      {
+        "bookmaker": "BetVictor",
+        "player1": 1.29,
+        "player2": 3.25
+      },
+      {
+        "bookmaker": "Betway",
+        "player1": 1.29,
+        "player2": 3.3
+      },
+      {
+        "bookmaker": "bwin",
+        "player1": 1.28,
+        "player2": 3.4
+      },
+      {
+        "bookmaker": "Coral",
+        "player1": 1.28,
+        "player2": 3.4
+      },
+      {
+        "bookmaker": "Interwetten",
+        "player1": 1.27,
+        "player2": 3.4
+      },
+      {
+        "bookmaker": "Ladbrokes",
+        "player1": 1.28,
+        "player2": 3.4
+      },
+      {
+        "bookmaker": "Pinnacle",
+        "player1": 1.3,
+        "player2": 3.67
+      },
+      {
+        "bookmaker": "Unibet",
+        "player1": 1.26,
+        "player2": 3.7
+      },
+      {
+        "bookmaker": "William Hill",
+        "player1": 1.29,
+        "player2": 3.5
+      }
+    ]
+  },
+  {
+    "matchId": "3391211",
+    "matchUrl": "https://www.tennisexplorer.com/match-detail/?id=3391211",
+    "date": "2026-11-30",
+    "time": "21:00",
+    "status": "finished",
+    "tour": "atp-single",
+    "tournament": "Bogotá challenger",
+    "tournamentUrl": "https://www.tennisexplorer.com/bogota-challenger/2026/atp-men/",
+    "round": "1. round",
+    "surface": "clay",
+    "player1": "Haita Stefan Horia",
+    "player1Url": "https://www.tennisexplorer.com/player/haita",
+    "player1Seed": null,
+    "player1Rank": 670,
+    "player2": "Guillen Meza Alvaro",
+    "player2Url": "https://www.tennisexplorer.com/player/guillen-meza",
+    "player2Seed": null,
+    "player2Rank": 538,
+    "winner": "Haita Stefan Horia",
+    "setsPlayer1": 2,
+    "setsPlayer2": 1,
+    "setScores": [
+      "1-6",
+      "6-3",
+      "7-6 6"
+    ],
+    "score": "2-1 (1-6, 6-3, 7-6 6)",
+    "h2h": "1-0",
+    "oddsPlayer1": 2.96,
+    "oddsPlayer2": 1.36,
+    "scrapedAt": "2026-12-01T15:19:06Z",
+    "bookmakerOdds": [
+      {
+        "bookmaker": "10Bet",
+        "player1": 3,
+        "player2": 1.33
+      },
+      {
+        "bookmaker": "bet-at-home",
+        "player1": 2.95,
+        "player2": 1.35
+      },
+      {
+        "bookmaker": "Betfair",
+        "player1": 3.19,
+        "player2": 1.4
+      },
+      {
+        "bookmaker": "Betsson",
+        "player1": 3,
+        "player2": 1.34
+      },
+      {
+        "bookmaker": "BetVictor",
+        "player1": 2.88,
+        "player2": 1.36
+      },
+      {
+        "bookmaker": "Betway",
+        "player1": 2.9,
+        "player2": 1.36
+      },
+      {
+        "bookmaker": "bwin",
+        "player1": 2.9,
+        "player2": 1.36
+      },
+      {
+        "bookmaker": "Coral",
+        "player1": 2.9,
+        "player2": 1.36
+      },
+      {
+        "bookmaker": "Interwetten",
+        "player1": 2.95,
+        "player2": 1.35
+      },
+      {
+        "bookmaker": "Ladbrokes",
+        "player1": 2.9,
+        "player2": 1.36
+      },
+      {
+        "bookmaker": "Unibet",
+        "player1": 3,
+        "player2": 1.36
+      },
+      {
+        "bookmaker": "William Hill",
+        "player1": 3,
+        "player2": 1.36
+      }
+    ]
+  },
+  {
+    "matchId": "3391207",
+    "matchUrl": "https://www.tennisexplorer.com/match-detail/?id=3391207",
+    "date": "2026-11-30",
+    "time": "19:50",
+    "status": "finished",
+    "tour": "atp-single",
+    "tournament": "Bogotá challenger",
+    "tournamentUrl": "https://www.tennisexplorer.com/bogota-challenger/2026/atp-men/",
+    "round": "1. round",
+    "surface": "clay",
+    "player1": "Magadan Alan",
+    "player1Url": "https://www.tennisexplorer.com/player/magadan-68c65",
+    "player1Seed": null,
+    "player1Rank": 431,
+    "player2": "Rico Arias Nicolas Esteban",
+    "player2Url": "https://www.tennisexplorer.com/player/rico-arias",
+    "player2Seed": null,
+    "player2Rank": 1489,
+    "winner": "Magadan Alan",
+    "setsPlayer1": 2,
+    "setsPlayer2": 0,
+    "setScores": [
+      "6-2",
+      "6-2"
+    ],
+    "score": "2-0 (6-2, 6-2)",
+    "h2h": "1-0",
+    "oddsPlayer1": 1.01,
+    "oddsPlayer2": 14,
+    "scrapedAt": "2026-12-01T15:19:06Z",
+    "bookmakerOdds": [
+      {
+        "bookmaker": "10Bet",
+        "player1": 1.02,
+        "player2": 13
+      },
+      {
+        "bookmaker": "bet-at-home",
+        "player1": 1.01,
+        "player2": 12
+      },
+      {
+        "bookmaker": "Betfair",
+        "player1": 1.02,
+        "player2": 6.51
+      },
+      {
+        "bookmaker": "Betsson",
+        "player1": 1.01,
+        "player2": 11
+      },
+      {
+        "bookmaker": "Betway",
+        "player1": 1.01,
+        "player2": 19
+      },
+      {
+        "bookmaker": "Interwetten",
+        "player1": 1.01,
+        "player2": 12
+      },
+      {
+        "bookmaker": "Unibet",
+        "player1": 1.02,
+        "player2": 16
+      },
+      {
+        "bookmaker": "William Hill",
+        "player1": 1.01,
+        "player2": 17
+      }
+    ]
+  }
+]
